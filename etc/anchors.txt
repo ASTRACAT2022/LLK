@@ -1,0 +1,2 @@
+# Place DNS root trust anchors (root.key) or other anchors here.
+# Example: fetch Root KSK from IANA or use system package to manage anchors.
